@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蔚来换电站每日记录</title>
+<meta name="description" content="蔚来全国换电站每日新增上线数量、新增站点名称与累计总数，数据来自蔚来官方公布。">
+<style>
+:root{--bg:#0b1220;--card:#131c2e;--text:#e8eef7;--muted:#93a4bb;--accent:#00c2a8;--line:#22314d}
+@media(prefers-color-scheme:light){:root{--bg:#f4f7fb;--card:#fff;--text:#16233a;--muted:#5d6f88;--line:#dbe4f0}}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text)}
+main{max-width:860px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:28px;margin:0 0 4px}.sub{color:var(--muted);margin:0 0 22px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:12px}
+.big{font-size:38px;font-weight:700;color:var(--accent);line-height:1.1}
+.lab{color:var(--muted);font-size:13px;margin-top:4px}
+h2{font-size:17px;margin:0 0 14px}h3{margin:0 0 10px;font-size:16px}
+.plus{color:var(--accent)}.tot{color:var(--muted);font-size:13px;font-weight:400}
+.bars{display:flex;align-items:flex-end;gap:8px;overflow-x:auto;padding-top:6px}
+.bar-wrap{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:38px;flex:1}
+.bar{width:70%;background:linear-gradient(180deg,#00c2a8,#0087c2);border-radius:6px 6px 0 0}
+.bar-val{font-size:12px;font-weight:600}.bar-lab{font-size:11px;color:var(--muted)}
+input{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:15px;margin-bottom:12px}
+ul{margin:0;padding-left:18px;line-height:1.9}
+.meta{color:var(--muted);font-size:13px;margin:10px 0 0}a{color:var(--accent);text-decoration:none}
+footer{color:var(--muted);font-size:12px;text-align:center;margin-top:24px;line-height:1.8}
+</style></head><body><main>
+<h1>蔚来换电站每日记录</h1>
+<p class="sub">全国换电站每日新增上线与累计总数 · 数据来自蔚来官方公布 · 更新至 2026-12-26</p>
+<div class="grid">
+<div class="card"><div class="big">4,457</div><div class="lab">全国换电站总数（座）</div></div>
+<div class="card"><div class="big">+10</div><div class="lab">2026-12-26 新增上线（座）</div></div>
+<div class="card"><div class="big">+55</div><div class="lab">近7日新增（日均 7.9）</div></div>
+<div class="card"><div class="big">10,196</div><div class="lab">全国充换电站总数（座）</div></div>
+</div>
+<section class="card"><h2>每日新增换电站</h2><div class="bars"><div class="bar-wrap"><div class="bar-val">+7</div><div class="bar" style="height:70px"></div><div class="bar-lab">12-19</div></div><div class="bar-wrap"><div class="bar-val">+11</div><div class="bar" style="height:110px"></div><div class="bar-lab">12-20</div></div><div class="bar-wrap"><div class="bar-val">+5</div><div class="bar" style="height:50px"></div><div class="bar-lab">12-21</div></div><div class="bar-wrap"><div class="bar-val">+6</div><div class="bar" style="height:60px"></div><div class="bar-lab">12-22</div></div><div class="bar-wrap"><div class="bar-val">+5</div><div class="bar" style="height:50px"></div><div class="bar-lab">12-23</div></div><div class="bar-wrap"><div class="bar-val">+10</div><div class="bar" style="height:100px"></div><div class="bar-lab">12-24</div></div><div class="bar-wrap"><div class="bar-val">+8</div><div class="bar" style="height:80px"></div><div class="bar-lab">12-25</div></div><div class="bar-wrap"><div class="bar-val">+10</div><div class="bar" style="height:100px"></div><div class="bar-lab">12-26</div></div></div></section>
+<section class="card"><h2>换电站总数走势</h2>
+<svg viewBox="0 0 600 140" width="100%" role="img" aria-label="总数走势">
+<polyline points="20.0,120.0 100.0,101.0 180.0,92.4 260.0,82.0 340.0,73.4 420.0,56.1 500.0,42.3 580.0,25.0" fill="none" stroke="#00c2a8" stroke-width="3" stroke-linejoin="round"/></svg>
+<p class="meta">2026-12-19 4,402 座 → 2026-12-26 4,457 座</p></section>
+<input id="q" type="search" placeholder="搜索站点名称，如：天津 / 南京 / NO.4457">
+<div id="days"><section class="card day" data-names="NO.4448 绵阳涪城区国际会展中心 NO.4449 邯郸丛台区东柳北大街 NO.4450 泉州晋江大桥 NO.4451 南宁青秀山北门 NO.4452 南宁东站 NO.4453 茂名大道中 NO.4454 厦门翔安机场高速沙美服务区大嶝岛方向 NO.4455 厦门翔安机场高速沙美服务区泉州方向 NO.4456 天津南站 NO.4457 西安航天揽月阁">
+<h3>2026-12-26 <span class="plus">+10 座</span> <span class="tot">累计 4,457 座</span></h3>
+<ul><li>NO.4448 绵阳涪城区国际会展中心</li><li>NO.4449 邯郸丛台区东柳北大街</li><li>NO.4450 泉州晋江大桥</li><li>NO.4451 南宁青秀山北门</li><li>NO.4452 南宁东站</li><li>NO.4453 茂名大道中</li><li>NO.4454 厦门翔安机场高速沙美服务区大嶝岛方向</li><li>NO.4455 厦门翔安机场高速沙美服务区泉州方向</li><li>NO.4456 天津南站</li><li>NO.4457 西安航天揽月阁</li></ul>
+<p class="meta">已确认（官方） · <a href="https://m.weibo.cn/status/5380299396744099" target="_blank" rel="noopener">官方原文</a></p></section><section class="card day" data-names="NO.4440 太原胜利街 NO.4441 保定白沟镇汽车站 NO.4442 天津津南海教园 NO.4443 临沂九州路 NO.4444 太原恒大悦府 NO.4445 太原府东街东延 NO.4446 G8513九绵高速白马王朗服务区绵阳方向 NO.4447 重庆南滨路融侨半岛">
+<h3>2026-12-25 <span class="plus">+8 座</span> <span class="tot">累计 4,447 座</span></h3>
+<ul><li>NO.4440 太原胜利街</li><li>NO.4441 保定白沟镇汽车站</li><li>NO.4442 天津津南海教园</li><li>NO.4443 临沂九州路</li><li>NO.4444 太原恒大悦府</li><li>NO.4445 太原府东街东延</li><li>NO.4446 G8513九绵高速白马王朗服务区绵阳方向</li><li>NO.4447 重庆南滨路融侨半岛</li></ul>
+<p class="meta">已确认（官方） · <a href="https://m.weibo.cn/status/5379937013596499" target="_blank" rel="noopener">官方原文</a></p></section><section class="card day" data-names="NO.4430 邢台南宫市青年街 NO.4431 潍坊奎文德润天宸 NO.4432 成都双流区航鹰东路 NO.4433 运城河津金港龙湾 NO.4434 太原享堂 NO.4435 长治西环路 NO.4436 天津西青大学城 NO.4437 西安雁塔石桥立交 NO.4438 渭南大荔体育运动中心 NO.4439 东莞大岭山百花洞广场">
+<h3>2026-12-24 <span class="plus">+10 座</span> <span class="tot">累计 4,439 座</span></h3>
+<ul><li>NO.4430 邢台南宫市青年街</li><li>NO.4431 潍坊奎文德润天宸</li><li>NO.4432 成都双流区航鹰东路</li><li>NO.4433 运城河津金港龙湾</li><li>NO.4434 太原享堂</li><li>NO.4435 长治西环路</li><li>NO.4436 天津西青大学城</li><li>NO.4437 西安雁塔石桥立交</li><li>NO.4438 渭南大荔体育运动中心</li><li>NO.4439 东莞大岭山百花洞广场</li></ul>
+<p class="meta">已确认（官方） · <a href="https://m.weibo.cn/status/5379574620753134" target="_blank" rel="noopener">官方原文</a></p></section><section class="card day" data-names="NO.4425 石家庄长安区正太公园 NO.4426 S1成万渝高速白龙服务区成都方向 NO.4427 S1成万渝高速白龙服务区重庆方向 NO.4428 赣州章贡水南路 NO.4429 天津东丽成林道">
+<h3>2026-12-23 <span class="plus">+5 座</span> <span class="tot">累计 4,429 座</span></h3>
+<ul><li>NO.4425 石家庄长安区正太公园</li><li>NO.4426 S1成万渝高速白龙服务区成都方向</li><li>NO.4427 S1成万渝高速白龙服务区重庆方向</li><li>NO.4428 赣州章贡水南路</li><li>NO.4429 天津东丽成林道</li></ul>
+<p class="meta">已确认（官方） · <a href="https://m.weibo.cn/status/5379212233151197" target="_blank" rel="noopener">官方原文</a></p></section><section class="card day" data-names="NO.4419 保定涿州市爱聚汇 NO.4420 天津河西三源振河 NO.4421 南京欧力德大厦 NO.4422 昆明彝人大酒店 NO.4423 西安高陵泾渭路 NO.4424 晋中灵石宏源国际饭店">
+<h3>2026-12-22 <span class="plus">+6 座</span> <span class="tot">累计 4,424 座</span></h3>
+<ul><li>NO.4419 保定涿州市爱聚汇</li><li>NO.4420 天津河西三源振河</li><li>NO.4421 南京欧力德大厦</li><li>NO.4422 昆明彝人大酒店</li><li>NO.4423 西安高陵泾渭路</li><li>NO.4424 晋中灵石宏源国际饭店</li></ul>
+<p class="meta">部分确认（总数与新增名称已官方确认） · <a href="https://m.weibo.cn/u/5675889356" target="_blank" rel="noopener">官方原文</a> · <a href="https://cdn-demo.nio.com/power-articles/20261223006" target="_blank" rel="noopener">官方原文</a></p></section><section class="card day" data-names="NO.4414 邯郸丛台区输元河南路 NO.4415 南通学成路 NO.4416 徐州云龙区唐盛路 NO.4417 唐山乐亭京唐港 NO.4418 渭南高新万达广场">
+<h3>2026-12-21 <span class="plus">+5 座</span> <span class="tot">累计 4,418 座</span></h3>
+<ul><li>NO.4414 邯郸丛台区输元河南路</li><li>NO.4415 南通学成路</li><li>NO.4416 徐州云龙区唐盛路</li><li>NO.4417 唐山乐亭京唐港</li><li>NO.4418 渭南高新万达广场</li></ul>
+<p class="meta">已确认（官方） · <a href="https://m.weibo.cn/u/5675889356" target="_blank" rel="noopener">官方原文</a> · <a href="https://cdn-demo.nio.com/power-articles/20261221015" target="_blank" rel="noopener">官方原文</a></p></section><section class="card day" data-names="NO.4403 石家庄长安区石钢遗址公园 NO.4404 海口世纪公园 NO.4405 重庆嘉鸿大道 NO.4406 重庆龙头寺橡树街 NO.4407 沧州运河永安北大街 NO.4408 济南东亚家居 NO.4409 泰安雷诺大厦 NO.4410 武汉二妃山公园 NO.4411 潮州潮安人民公园 NO.4412 无锡盛岸公交总站 NO.4413 无锡华清桥公交停车场">
+<h3>2026-12-20 <span class="plus">+11 座</span> <span class="tot">累计 4,413 座</span></h3>
+<ul><li>NO.4403 石家庄长安区石钢遗址公园</li><li>NO.4404 海口世纪公园</li><li>NO.4405 重庆嘉鸿大道</li><li>NO.4406 重庆龙头寺橡树街</li><li>NO.4407 沧州运河永安北大街</li><li>NO.4408 济南东亚家居</li><li>NO.4409 泰安雷诺大厦</li><li>NO.4410 武汉二妃山公园</li><li>NO.4411 潮州潮安人民公园</li><li>NO.4412 无锡盛岸公交总站</li><li>NO.4413 无锡华清桥公交停车场</li></ul>
+<p class="meta">已确认（官方） · <a href="https://m.weibo.cn/status/5378125074006266" target="_blank" rel="noopener">官方原文</a></p></section><section class="card day" data-names="NO.4396 苍南银泰城 NO.4397 深圳坪山龙背 NO.4398 深圳龙华下油松 NO.4399 深圳宝安臣田创智都 NO.4400 深圳罗湖莲塘罗沙路 NO.4401 武汉站 NO.4402 烟台莱州文昌北路">
+<h3>2026-12-19 <span class="plus">+7 座</span> <span class="tot">累计 4,402 座</span></h3>
+<ul><li>NO.4396 苍南银泰城</li><li>NO.4397 深圳坪山龙背</li><li>NO.4398 深圳龙华下油松</li><li>NO.4399 深圳宝安臣田创智都</li><li>NO.4400 深圳罗湖莲塘罗沙路</li><li>NO.4401 武汉站</li><li>NO.4402 烟台莱州文昌北路</li></ul>
+<p class="meta">已确认（官方） · <a href="https://m.weibo.cn/status/5377747582453093" target="_blank" rel="noopener">官方原文</a></p></section></div>
+<footer>仅统计换电站，不含充电站/超充站。数据以蔚来官方公布为准，本站为个人记录，非蔚来官方网站。</footer>
+</main>
+<script>
+document.getElementById('q').addEventListener('input',function(){
+  var q=this.value.trim();
+  document.querySelectorAll('.day').forEach(function(el){
+    el.style.display=(!q||el.dataset.names.indexOf(q)>-1||el.textContent.indexOf(q)>-1)?'':'none';
+  });
+});
+</script></body></html>
